@@ -1,0 +1,11 @@
+library(shiny)
+library(bslib)
+library(brand.yml)
+library(ggplot2)
+library(plotly)
+library(car)
+library(DT)
+
+source("person1_anova.R")
+source("person2_glm_outliers.R")
+climate_data <- ga2_prepare_data("hanoi_climate_daily.csv")
