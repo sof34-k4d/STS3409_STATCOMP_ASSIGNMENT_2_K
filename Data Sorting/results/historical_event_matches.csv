@@ -1,0 +1,4 @@
+"event","start","end","source","peak_date","peak_mm_day","window_total_mm","record_percentile","daily_q99_mm","days_above_q99","days_present"
+"August 1971 Red River flood crest","1971-08-20","1971-08-24","https://openjicareport.jica.go.jp/pdf/11718434_02.pdf#page=17",1971-08-22,11.2319937792,31.88986054848,87.2198820556024,34.0783276524481,0,5
+"October-November 2008 Hanoi flood","2008-10-30","2008-11-01","https://www.jstage.jst.go.jp/article/jmsj/89A/0/89A_0_331/_article",2008-10-31,25.4064177504,35.760102048,97.3757371524853,34.0783276524481,0,3
+"2013 Tropical Storm Jebi","2013-08-02","2013-08-04","https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/AnnualReport/2013/Text/Text2013.pdf#page=74",2013-08-03,101.967723072,141.5926212768,99.9957877000843,34.0783276524481,1,3

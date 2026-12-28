@@ -1,0 +1,4 @@
+"test","statistic","df1","df2","p_value","variable","grouping","alpha","p_holm_across_variables"
+"Paired t-test: Monsoon minus Dry",84.978372012906,63,,1.03834276816458e-66,"temperature","season",0.05,3.11502830449373e-66
+"Paired t-test: Monsoon minus Dry",43.5557231298497,63,,9.54717453311628e-49,"precipitation","season",0.05,1.90943490662326e-48
+"Paired t-test: Monsoon minus Dry",-21.5914189127617,63,,8.17804832410835e-31,"wind_speed","season",0.05,8.17804832410835e-31
